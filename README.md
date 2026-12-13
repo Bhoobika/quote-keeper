@@ -6,7 +6,7 @@ A quote of the day and new quotes from an outside API, with a built-in list when
 
 **Built for:** Workora Full Stack Development, Task 4 (Quote Generator with History)
 
-!\[Screenshot of the app](screenshot.png)
+![Screenshot of the app](screenshot.png)
 
 ## What it does
 
